@@ -1,4 +1,4 @@
-https://github.com/mahajannaman156-lgtm/vyora.gitimport { useState } from 'react';
+import { useState } from 'react';
 import { PRODUCT_CATEGORIES } from '../data/siteData';
 import { Icon } from './Icons';
 
